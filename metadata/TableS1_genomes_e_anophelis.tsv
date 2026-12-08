@@ -1,0 +1,231 @@
+accession	assembly_name	assembly_level	total_length	contig_n50	bioproject	geo_loc_name	collection_date	isolation_source	host	ANI_ref	AF_query	in_matrix
+GCA_001011675.1	ASM101167v1	Complete Genome	3938967	3938967	PRJNA210135	China		sputum		98.4	92.74	True
+GCA_001050935.1	ASM105093v1	Scaffold	3922153	29223	PRJEB5025					98.79	90.93	True
+GCA_014219575.1	ASM1421957v1	Scaffold	4077965	521698	PRJNA595705	China	2004		Homo sapiens	98.6	89.41	True
+GCA_014219595.1	ASM1421959v1	Scaffold	4112666	343009	PRJNA595705	China	2004		Homo sapiens	98.63	88.64	False
+GCA_014219625.1	ASM1421962v1	Scaffold	4138477	341108	PRJNA595705	China	2004		Homo sapiens	98.61	87.67	False
+GCA_014219635.1	ASM1421963v1	Scaffold	3972326	272499	PRJNA595705	China	2009		Homo sapiens	98.92	94.88	False
+GCA_014219665.1	ASM1421966v1	Scaffold	4097418	563988	PRJNA595705	China	2009		Homo sapiens	98.47	88.97	False
+GCA_014219685.1	ASM1421968v1	Scaffold	4048914	191920	PRJNA595705	China	2009		Homo sapiens	98.37	87.12	False
+GCA_014219695.1	ASM1421969v1	Scaffold	4046723	294681	PRJNA595705	China	2009		Homo sapiens	98.79	89.02	False
+GCA_014219705.1	ASM1421970v1	Scaffold	4046695	296620	PRJNA595705	China	2009		Homo sapiens	98.72	89.4	False
+GCA_014219745.1	ASM1421974v1	Scaffold	3996851	191920	PRJNA595705	China	2007		Homo sapiens	98.33	89.05	False
+GCA_014219765.1	ASM1421976v1	Scaffold	4097691	476691	PRJNA595705	China	2007		Homo sapiens	98.48	88.45	False
+GCA_014219775.1	ASM1421977v1	Scaffold	4058014	191920	PRJNA595705	China	2007		Homo sapiens	98.34	87.6	False
+GCA_014219805.1	ASM1421980v1	Scaffold	4049358	294681	PRJNA595705	China	2010		Homo sapiens	98.71	89.43	False
+GCA_014219815.1	ASM1421981v1	Scaffold	3999901	191920	PRJNA595705	China	2009		Homo sapiens	98.37	88.39	False
+GCA_014219825.1	ASM1421982v1	Scaffold	4043938	521698	PRJNA595705	China	2005		Homo sapiens	98.61	90.21	False
+GCA_014219865.1	ASM1421986v1	Scaffold	4045590	493172	PRJNA595705	China	2005		Homo sapiens	98.63	90.14	False
+GCA_014219885.1	ASM1421988v1	Scaffold	4086381	342965	PRJNA595705	China	2005		Homo sapiens	98.65	88.9	False
+GCA_014219905.1	ASM1421990v1	Scaffold	4099824	268579	PRJNA595705	China	2005		Homo sapiens	98.65	88.7	False
+GCA_014220675.1	ASM1422067v1	Scaffold	4101233	548709	PRJNA595705	China	2007		Homo sapiens	98.51	88.38	False
+GCA_014220725.1	ASM1422072v1	Scaffold	4046602	294681	PRJNA595705	China	2010		Homo sapiens	98.64	89.42	False
+GCA_014220735.1	ASM1422073v1	Scaffold	4085347	191920	PRJNA595705	China	2009		Homo sapiens	98.4	86.64	False
+GCA_014220885.1	ASM1422088v1	Scaffold	4047504	296357	PRJNA595705	China	2004		Homo sapiens	98.71	89.35	False
+GCA_014220925.1	ASM1422092v1	Scaffold	4114674	548711	PRJNA595705	China	2010		Homo sapiens	98.45	88.55	False
+GCA_014702245.1	ASM1470224v1	Complete Genome	4201198	4201198	PRJNA507867	Taiwan	2015	blood	Homo sapiens	98.49	88.18	True
+GCA_001521815.1	ASM152181v1	Scaffold	3959896	361029	PRJNA301708	USA: Florida	1950	blood	Homo sapiens	98.7	91.16	True
+GCA_015704915.1	ASM1570491v1	Scaffold	3951373	834390	PRJNA577364	China: Guangzhou	2018-08-07	blood	Homo sapiens	98.64	91.98	False
+GCA_001596175.2	ASM159617v2	Complete Genome	3931222	3931222	PRJNA315668	USA: WI	2016-02-01	missing	Homo sapiens	98.65	92.5	True
+GCA_001618465.2	ASM161846v2	Complete Genome	3931222	3931222	PRJNA315668	USA: WI	2016-02-01	blood	Homo sapiens	98.65	92.5	False
+GCA_001618505.2	ASM161850v2	Complete Genome	3853453	3853453	PRJNA315668	USA: WI	2016-02-01	missing	Homo sapiens	98.65	92.77	False
+GCA_001618545.2	ASM161854v2	Complete Genome	3931222	3931222	PRJNA315668	USA: WI	2016-02-01	missing	Homo sapiens	98.65	92.5	False
+GCA_016838625.1	ASM1683862v1	Complete Genome	3957392	3957392	PRJNA698406	India:Puttaparthi	2014-11	blood	Homo sapiens	97.74	92.18	True
+GCA_001703835.1	ASM170383v1	Scaffold	4084052	1882703	PRJNA317034	Taiwan: Kaohsiung	2010-01-07	blood	Homo sapiens	97.63	91.63	True
+GCA_002022025.1	ASM202202v1	Complete Genome	3986480	3986480	PRJNA326741	USA: Florida	1950	blood	Homo sapiens	98.63	92.2	False
+GCA_002022045.1	ASM202204v1	Complete Genome	4184507	4184507	PRJNA326741	USA: AL	2011		Zea mays	97.86	85.48	False
+GCA_002022065.1	ASM202206v1	Complete Genome	4006214	4006214	PRJNA326741	USA: SC	1957		Homo sapiens	98.56	90.34	False
+GCA_002022085.1	ASM202208v1	Complete Genome	4281097	4245829	PRJNA326741	Kuwait	1982		Homo sapiens	98.15	82.89	True
+GCA_002023105.1	ASM202310v1	Scaffold	3907166	423765	PRJNA301708	USA: WI	2016-02-01	missing	Homo sapiens	98.61	92.56	False
+GCA_002023235.2	ASM202323v2	Complete Genome	4116824	4116824	PRJNA326741	USA: CA	1979	blood	Homo sapiens	98.26	87.93	False
+GCA_002023665.2	ASM202366v2	Complete Genome	4058311	4058311	PRJNA301708	Sweden	2006-09	Anopheles gambiae G3 adults	Anopheles gambiae lab colony	100.0	99.97	True
+GCA_002024825.1	ASM202482v1	Complete Genome	3974275	3974275	PRJNA326741	USA: FL	1982	CSF	Homo sapiens	98.58	91.0	False
+GCA_022221405.1	ASM2222140v1	Complete Genome	3909347	3909347	PRJNA741344	Taiwan	2021	blood	Homo sapiens	98.72	93.22	False
+GCA_022221425.1	ASM2222142v1	Complete Genome	3917183	3917183	PRJNA741344	Taiwan	2021	blood	Homo sapiens	98.39	93.34	False
+GCA_022221445.1	ASM2222144v1	Complete Genome	4147522	4147522	PRJNA741344	Taiwan	2008	blood	Homo sapiens	98.24	87.22	False
+GCA_022221465.1	ASM2222146v1	Complete Genome	3917294	3917294	PRJNA741344	Taiwan	2008	blood	Homo sapiens	98.41	93.35	False
+GCA_022221485.1	ASM2222148v1	Complete Genome	3909169	3909169	PRJNA741344	Taiwan	2002	blood	Homo sapiens	98.72	93.28	False
+GCA_022221505.1	ASM2222150v1	Complete Genome	4157513	4157513	PRJNA741344	Taiwan	2002	respiratory	Homo sapiens	98.24	87.01	False
+GCA_022555505.1	ASM2255550v1	Scaffold	4100893	369671	PRJNA806644	Russia: Samara	2020-01-28		Homo sapiens	97.97	85.69	True
+GCA_002277995.2	ASM227799v2	Complete Genome	4074206	4074206	PRJNA231221	Sweden	missing	blood	Homo sapiens	98.51	88.93	True
+GCA_023092945.2	ASM2309294v2	Complete Genome	4101443	4098743	PRJNA812595	USA	2022-04-11	skin	Homo sapiens	98.71	88.46	False
+GCA_002310515.1	ASM231051v1	Complete Genome	4093812	4093812	PRJNA326741	China: Sichuan	2015-07		Anopheles sinensis	100.0	99.97	True
+GCA_002310535.1	ASM231053v1	Complete Genome	4093812	4093812	PRJNA326741	China: Sichuan	2015-07		Anopheles sinensis	100.0	99.97	True
+GCA_023336435.1	ASM2333643v1	Scaffold	4029820	367235	PRJNA834113	USA: Ohio	2021-08-26	Fluid_Tracheal aspirate	Homo sapiens	98.71	88.83	False
+GCA_023336485.1	ASM2333648v1	Scaffold	4050371	650269	PRJNA834124	USA: Ohio	2022-03-24	sputum	Homo sapiens	98.64	87.4	False
+GCA_023336515.1	ASM2333651v1	Scaffold	4233808	335634	PRJNA834123	USA: Ohio	2022-03-06	aspirate	Homo sapiens	97.85	84.33	False
+GCA_023336695.1	ASM2333669v1	Scaffold	4030931	591211	PRJNA834112	USA: Ohio	2021-08-19	sputum	Homo sapiens	98.7	88.65	False
+GCA_000240095.3	ASM24009v3	Complete Genome	4093812	4093812	PRJNA77829	USA: New Mexico	2010-08	gut	Anopheles gambiae	100.0	99.97	True
+GCA_024205025.1	ASM2420502v1	Complete Genome	4023769	4023769	PRJNA707236	Taiwan	2015	hospital environment	not applicable	98.49	89.67	False
+GCA_024205045.1	ASM2420504v1	Complete Genome	4191167	4191167	PRJNA707236	Taiwan	2018	hospital environment	not applicable	98.49	88.4	False
+GCA_024205065.1	ASM2420506v1	Complete Genome	4023670	4023670	PRJNA707236	Taiwan	2015	hospital environment	not applicable	98.71	90.78	False
+GCA_024205085.1	ASM2420508v1	Complete Genome	4194549	4194549	PRJNA707236	Taiwan	2017	blood	Homo sapiens	98.47	88.55	False
+GCA_024205105.1	ASM2420510v1	Complete Genome	4175258	4175258	PRJNA707236	Taiwan	2017	blood	Homo sapiens	98.49	88.73	False
+GCA_024205125.1	ASM2420512v1	Complete Genome	4174898	4174898	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205145.1	ASM2420514v1	Complete Genome	4174387	4174387	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.75	False
+GCA_024205165.1	ASM2420516v1	Complete Genome	4150716	4150716	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.64	89.34	False
+GCA_024205185.1	ASM2420518v1	Complete Genome	4174699	4174699	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205425.1	ASM2420542v1	Complete Genome	4174868	4174868	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205445.1	ASM2420544v1	Complete Genome	4174743	4174743	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205465.1	ASM2420546v1	Complete Genome	4174562	4174562	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.75	False
+GCA_024205485.1	ASM2420548v1	Complete Genome	4174896	4174896	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205505.1	ASM2420550v1	Complete Genome	4154020	4154020	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.65	89.05	False
+GCA_024205525.1	ASM2420552v1	Complete Genome	4175073	4175073	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205545.1	ASM2420554v1	Complete Genome	4174905	4174905	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205565.1	ASM2420556v1	Complete Genome	4174894	4174894	PRJNA707236	Taiwan	2016	blood	Homo sapiens	98.49	88.74	False
+GCA_024205585.1	ASM2420558v1	Complete Genome	4174896	4174896	PRJNA707236	Taiwan	2015	blood	Homo sapiens	98.49	88.74	False
+GCA_024205605.1	ASM2420560v1	Complete Genome	4049143	4049143	PRJNA707236	Taiwan	2013	blood	Homo sapiens	98.65	90.14	False
+GCA_024205625.1	ASM2420562v1	Complete Genome	4019226	3982150	PRJNA707236	Taiwan	2010	blood	Homo sapiens	98.72	90.09	False
+GCA_024205645.1	ASM2420564v1	Complete Genome	4202044	4202044	PRJNA707236	Taiwan	2015	blood	Homo sapiens	98.49	88.17	False
+GCA_025061235.1	ASM2506123v1	Scaffold	4049806	248049	PRJNA875110	USA: Oklahoma	2019	derived in vitro from Elizabethkingia anophelis type strain R26		99.99	99.13	False
+GCA_025061295.1	ASM2506129v1	Scaffold	4049346	200417	PRJNA875117	USA: Oklahoma	2019	in vitro derived from Elizabethkingia anophelis type strain R26		99.99	99.0	False
+GCA_025061445.1	ASM2506144v1	Scaffold	4051697	276632	PRJNA875105	USA: Oklahoma	2019	in vitro derived from type strain R26		99.99	99.0	False
+GCA_025192085.1	ASM2519208v1	Scaffold	4006446	243357	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.35	89.39	False
+GCA_025192125.1	ASM2519212v1	Scaffold	4382207	222257	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.33	80.69	False
+GCA_025192145.1	ASM2519214v1	Scaffold	3887045	364654	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	99.97	99.8	False
+GCA_025192165.1	ASM2519216v1	Scaffold	4036926	170371	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.31	88.83	False
+GCA_025192185.1	ASM2519218v1	Scaffold	4021750	109228	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.21	89.45	False
+GCA_025192195.1	ASM2519219v1	Scaffold	4038351	110953	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.26	89.16	False
+GCA_025192235.1	ASM2519223v1	Scaffold	3953158	401762	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.48	89.9	False
+GCA_025192265.1	ASM2519226v1	Scaffold	3897386	969165	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.64	92.3	False
+GCA_025192285.1	ASM2519228v1	Scaffold	4008379	243357	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.39	89.05	False
+GCA_025192295.1	ASM2519229v1	Scaffold	4006522	243357	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.31	89.41	False
+GCA_025192325.1	ASM2519232v1	Scaffold	4210151	296690	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.92	89.03	False
+GCA_025192445.1	ASM2519244v1	Scaffold	4111862	261590	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.99	92.16	False
+GCA_025192785.1	ASM2519278v1	Scaffold	3955422	462041	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.63	91.9	False
+GCA_025192805.1	ASM2519280v1	Scaffold	3942568	403840	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	99.02	94.41	False
+GCA_025192845.1	ASM2519284v1	Scaffold	4017500	351313	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	99.01	92.92	False
+GCA_025192885.1	ASM2519288v1	Scaffold	4071582	610138	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	97.89	88.15	False
+GCA_025192905.1	ASM2519290v1	Scaffold	3990437	475298	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.61	91.72	False
+GCA_025192915.1	ASM2519291v1	Scaffold	3990924	475298	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.78	91.13	False
+GCA_025193205.1	ASM2519320v1	Scaffold	4053966	246395	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	99.1	91.44	False
+GCA_025193265.1	ASM2519326v1	Scaffold	4038110	112936	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.2	88.78	False
+GCA_025193345.1	ASM2519334v1	Scaffold	4041245	112936	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.23	88.94	False
+GCA_025193365.1	ASM2519336v1	Scaffold	4058210	165514	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.29	87.57	False
+GCA_025193405.1	ASM2519340v1	Scaffold	3988755	392886	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.55	91.24	False
+GCA_025193455.1	ASM2519345v1	Scaffold	3887072	364762	PRJNA643387	China: Zhejiang	2017	Clinical isolate from patient	Homo sapiens	99.97	99.71	False
+GCA_025195145.1	ASM2519514v1	Scaffold	4038178	112936	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.21	88.99	False
+GCA_025195225.1	ASM2519522v1	Scaffold	3898309	322542	PRJNA643387	China: Zhejiang	2018	Clinical isolate from patient	Homo sapiens	98.7	91.27	False
+GCA_025195365.1	ASM2519536v1	Scaffold	4047439	250625	PRJNA643387	China: Zhejiang	2017	Clinical isolate from patient	Homo sapiens	99.1	92.28	False
+GCA_025195485.1	ASM2519548v1	Scaffold	3950080	362079	PRJNA643387	China: Zhejiang	2017	Clinical isolate from patient	Homo sapiens	98.34	91.22	False
+GCA_025195625.1	ASM2519562v1	Scaffold	4081241	276395	PRJNA643387	China: Zhejiang	2017	Clinical isolate from patient	Homo sapiens	98.44	89.45	False
+GCA_025195645.1	ASM2519564v1	Scaffold	3922120	608390	PRJNA643387	China: Zhejiang	2017	Clinical isolate from patient	Homo sapiens	98.65	93.03	False
+GCA_025195705.1	ASM2519570v1	Scaffold	4205032	336072	PRJNA643387	China: Fujian	2017	Clinical isolate from patient	Homo sapiens	98.09	83.07	False
+GCA_025195725.1	ASM2519572v1	Scaffold	4037624	155276	PRJNA643387	China: Anhui	2016	Clinical isolate from patient	Homo sapiens	98.3	88.96	False
+GCA_025195985.1	ASM2519598v1	Scaffold	3949645	211571	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.4	90.72	False
+GCA_025196105.1	ASM2519610v1	Scaffold	3897668	364654	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	99.97	99.54	False
+GCA_025196145.1	ASM2519614v1	Scaffold	4079980	380443	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.25	88.13	False
+GCA_025196215.1	ASM2519621v1	Scaffold	4042934	332730	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.61	91.88	False
+GCA_025196245.1	ASM2519624v1	Scaffold	4306676	325969	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.72	81.66	False
+GCA_025196345.1	ASM2519634v1	Scaffold	4002358	522112	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.72	91.0	False
+GCA_025196365.1	ASM2519636v1	Scaffold	4004669	491060	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.56	91.49	False
+GCA_025196385.1	ASM2519638v1	Scaffold	3646639	965255	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.72	92.37	False
+GCA_025196465.1	ASM2519646v1	Scaffold	4079866	466877	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.27	88.16	False
+GCA_025196525.1	ASM2519652v1	Scaffold	4041447	170371	PRJNA643387	China: Zhejiang	2016	Clinical isolate from patient	Homo sapiens	98.43	88.04	False
+GCA_025196625.1	ASM2519662v1	Scaffold	3895339	632092	PRJNA643387	China: Zhejiang	2015	Clinical isolate from patient	Homo sapiens	98.3	90.14	False
+GCA_025196745.1	ASM2519674v1	Scaffold	4010304	375653	PRJNA643387	China: Zhejiang	2015	Clinical isolate from patient	Homo sapiens	98.71	91.99	False
+GCA_025196845.1	ASM2519684v1	Scaffold	3917756	366602	PRJNA643387	China: Zhejiang	2015	Clinical isolate from patient	Homo sapiens	98.55	92.21	False
+GCA_025196905.1	ASM2519690v1	Scaffold	4078580	1023503	PRJNA643387	China: Zhejiang	2015	Clinical isolate from patient	Homo sapiens	98.19	88.89	False
+GCA_025196945.1	ASM2519694v1	Scaffold	3827050	608999	PRJNA643387	China: Zhejiang	2015	Clinical isolate from patient	Homo sapiens	98.52	91.1	False
+GCA_025197005.1	ASM2519700v1	Scaffold	4042223	170371	PRJNA643387	China: Zhejiang	2014	Clinical isolate from patient	Homo sapiens	98.43	87.78	False
+GCA_025197025.1	ASM2519702v1	Scaffold	3944030	302695	PRJNA643387	China: Zhejiang	2014	Clinical isolate from patient	Homo sapiens	98.35	89.49	False
+GCA_025197065.1	ASM2519706v1	Scaffold	3980786	526874	PRJNA643387	China: Zhejiang	2014	Clinical isolate from patient	Homo sapiens	98.58	90.36	False
+GCA_025197125.1	ASM2519712v1	Scaffold	3855481	618690	PRJNA643387	China: Zhejiang	2014	Clinical isolate from patient	Homo sapiens	98.72	93.39	False
+GCA_025197255.1	ASM2519725v1	Scaffold	4199676	318489	PRJNA643387	China: Zhejiang	2014	Clinical isolate from patient	Homo sapiens	98.61	87.76	False
+GCA_025197585.1	ASM2519758v1	Scaffold	4047361	222216	PRJNA643387	China: Zhejiang	2012	Clinical isolate from patient	Homo sapiens	98.31	87.4	False
+GCA_025197605.1	ASM2519760v1	Scaffold	3991807	558399	PRJNA643387	China: Zhejiang	2011	Clinical isolate from patient	Homo sapiens	98.64	93.22	False
+GCA_025197665.1	ASM2519766v1	Scaffold	4100607	163872	PRJNA643387	China: Nei Mongol	2011	Clinical isolate from patient	Homo sapiens	98.37	86.17	False
+GCA_025449135.1	ASM2544913v1	Complete Genome	4045260	4045260	PRJNA882201	Taiwan	2012-12-08	blood	Homo sapiens	98.65	90.27	False
+GCA_025962595.1	ASM2596259v1	Scaffold	3995984	639948	PRJNA632108	USA: Texas	missing	missing	not applicable	97.89	88.95	False
+GCA_025962615.1	ASM2596261v1	Scaffold	3995977	639948	PRJNA632113	USA: Texas	missing	missing	not applicable	97.87	88.81	False
+GCA_025962625.1	ASM2596262v1	Scaffold	3995984	639948	PRJNA632077	USA: Texas	missing	missing	not applicable	97.99	88.69	False
+GCA_002888615.1	ASM288861v1	Scaffold	3983028	34058	PRJEB5026					97.88	88.79	False
+GCA_028898485.3	ASM2889848v3	Complete Genome	4168384	4168384	PRJNA812595	USA	2023-02-08	sputum	Homo sapiens	98.45	87.24	False
+GCA_002951395.1	ASM295139v1	Complete Genome	3998386	3998386	PRJNA231221	USA:DC	2014-01-13	endotracheal aspirate	Homo sapiens	98.52	91.06	False
+GCA_002951455.1	ASM295145v1	Complete Genome	3998385	3998385	PRJNA231221	USA:DC	2014-01-23	endotracheal aspirate	Homo sapiens	98.56	90.37	False
+GCA_029623655.1	ASM2962365v1	Complete Genome	4182272	4182272	PRJNA930912	Australia:Queensland	2019	Aedes aegypti mosquito		98.35	89.56	True
+GCA_029873315.1	ASM2987331v1	Complete Genome	3902723	3902723	PRJNA891778	China:Guangdong	2021-02-24		Aquarana catesbeiana	98.7	94.55	False
+GCA_030344955.1	ASM3034495v1	Chromosome	4058535	2244750	PRJNA954589	Turkey	2022-09-10	blood	Homo sapiens	98.99	99.13	True
+GCA_031101875.3	ASM3110187v3	Complete Genome	4142802	4142802	PRJNA812595	USA	2023-07-17	sputum	Homo sapiens	98.45	87.78	False
+GCA_037008785.2	ASM3700878v2	Complete Genome	4097028	4097028	PRJNA812595	USA	2024-02-27	sputum	Homo sapiens	98.49	89.06	False
+GCA_037173145.1	ASM3717314v1	Scaffold	3955998	449922	PRJNA1082488	India	2023-05-19	raw milk	Bos taurus	97.99	90.15	True
+GCA_003971175.1	ASM397117v1	Chromosome	4239228	4239128	PRJNA508774	Cameroon	2006		Anopheles coluzzii	98.23	86.21	True
+GCA_041531575.1	ASM4153157v1	Chromosome	4363694	446648	PRJNA1145294	India: Karnataka	2021-05-17	lake water		97.89	83.04	True
+GCA_044324955.1	ASM4432495v1	Complete Genome	3963679	3963679	PRJNA1175025	Malaysia: Negeri Sembilan, Seremban	2022-01-12	swab from burns	Homo sapiens	98.65	91.81	True
+GCA_044324965.1	ASM4432496v1	Complete Genome	4039782	4039782	PRJNA1175025	Malaysia: Negeri Sembilan, Seremban	2022-01-27	blood culture	Homo sapiens	98.51	87.81	True
+GCA_044324975.1	ASM4432497v1	Complete Genome	3859971	3859971	PRJNA1175025	Malaysia: Negeri Sembilan, Seremban	2022-02-25	blood culture	Homo sapiens	98.39	93.8	True
+GCA_044324985.1	ASM4432498v1	Complete Genome	4238046	4238046	PRJNA1175025	Malaysia: Negeri Sembilan, Seremban	2021-12-27	blood culture	Homo sapiens	98.14	83.42	False
+GCA_044324995.1	ASM4432499v1	Complete Genome	4265224	4265224	PRJNA1175025	Malaysia: Negeri Sembilan, Seremban	2021-12-21	blood culture	Homo sapiens	98.14	82.89	False
+GCA_044325005.1	ASM4432500v1	Complete Genome	4265228	4265228	PRJNA1175025	Malaysia: Negeri Sembilan, Seremban	2021-11-19	blood culture	Homo sapiens	98.14	82.89	False
+GCA_044325015.1	ASM4432501v1	Complete Genome	4065131	4065131	PRJNA1175025	Malaysia: Negeri Sembilan, Seremban	2022-01-05	swab from burns	Homo sapiens	97.72	90.13	False
+GCA_045571525.1	ASM4557152v1	Complete Genome	4175068	4175068	PRJNA974882	Taiwan	2021	blood	Homo sapiens	98.49	88.74	False
+GCA_045571535.1	ASM4557153v1	Complete Genome	4175070	4175070	PRJNA974882	Taiwan	2021	blood	Homo sapiens	98.49	88.74	False
+GCA_045571545.1	ASM4557154v1	Complete Genome	4177892	4177892	PRJNA974882	Taiwan	2016	blood	Homo sapiens	98.49	88.64	False
+GCA_045571555.1	ASM4557155v1	Complete Genome	4233862	4233862	PRJNA974882	Taiwan	2021	blood	Homo sapiens	98.49	87.5	False
+GCA_045690275.1	ASM4569027v1	Complete Genome	4171663	4171663	PRJNA812595	USA	2024-01-22	sputum	Homo sapiens	98.45	86.93	False
+GCA_000495935.2	ASM49593v2	Complete Genome	4369828	4369828	PRJNA205476	Singapore	2012	patient from the cardio-thoracic ICU ward in National University Hospital	Homo sapiens	98.2	84.62	True
+GCA_052368345.1	ASM5236834v1	Complete Genome	4005591	4005591	PRJNA1308264	Taiwan	2025-03-28	not applicable	not applicable	98.47	90.46	False
+GCA_052368395.1	ASM5236839v1	Complete Genome	4004477	4004477	PRJNA1308264	Taiwan	2024-03-15	not applicable	not applicable	98.6	90.0	False
+GCA_052368665.1	ASM5236866v1	Complete Genome	4005592	4005592	PRJNA1308264	Taiwan	2008-08-09	blood	Homo sapiens	98.61	89.81	False
+GCA_052368715.1	ASM5236871v1	Complete Genome	3917773	3917773	PRJNA1308264	Taiwan	2022-12-16	not applicable	not applicable	98.49	92.88	False
+GCA_052540635.1	ASM5254063v1	Complete Genome	4090918	4090918	PRJNA1311553	China:Nanchang	2024-03-01	hospital		98.27	89.23	False
+GCA_054953245.1	ASM5495324v1	Complete Genome	4146280	4146280	PRJNA1308264	Taiwan	2025-05-06	not applicable	not applicable	98.24	87.25	False
+GCA_054953255.1	ASM5495325v1	Complete Genome	4146278	4146278	PRJNA1308264	Taiwan	2025-05-06	not applicable	not applicable	98.24	87.25	False
+GCA_054953305.1	ASM5495330v1	Complete Genome	4232677	4201276	PRJNA1308264	Taiwan	2018-07-16	blood	Homo sapiens	98.49	87.53	False
+GCA_054953345.1	ASM5495334v1	Complete Genome	4159257	4151863	PRJNA1308264	Taiwan	2014-06-29	blood	Homo sapiens	98.73	88.04	False
+GCA_054953365.1	ASM5495336v1	Complete Genome	4146294	4146294	PRJNA1308264	Taiwan	2025-05-06	not applicable	not applicable	98.24	87.25	False
+GCA_054953385.1	ASM5495338v1	Complete Genome	4146282	4146282	PRJNA1308264	Taiwan	2025-05-06	not applicable	not applicable	98.24	87.25	False
+GCA_055382665.1	ASM5538266v1	Complete Genome	4138067	3538953	PRJDB18156	Thailand:Bangkok	2023		Culex	97.6	88.89	True
+GCA_056134065.1	ASM5613406v1	Complete Genome	3984306	3984306	PRJNA1313454	Thailand: Chiang Mai	2021-07-08	Ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.71	91.94	True
+GCA_056134085.1	ASM5613408v1	Complete Genome	4113237	4113237	PRJNA1313454	Thailand: Chiang Mai	2021-07-17	Ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.24	88.14	True
+GCA_056134105.1	ASM5613410v1	Complete Genome	3915911	3915911	PRJNA1313454	Thailand: Chiang Mai	2021-10-08	Ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.46	92.7	False
+GCA_056134125.1	ASM5613412v1	Complete Genome	3867809	3867809	PRJNA1313454	Thailand: Chiang Mai	2021-10-03	Patient's specimen from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.59	94.22	False
+GCA_056134145.1	ASM5613414v1	Complete Genome	4038728	4038728	PRJNA1313454	Thailand: Chiang Mai	2021-12-07	Patient's specimen from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.41	90.3	False
+GCA_056134185.1	ASM5613418v1	Complete Genome	4020428	4020428	PRJNA1313454	Thailand: Chiang Mai	2022-01-09	Patient's specimen from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.48	88.95	False
+GCA_056134205.1	ASM5613420v1	Complete Genome	4313798	4313798	PRJNA1313454	Thailand: Chiang Mai	2022-01-24	Patient's specimen from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.39	83.87	False
+GCA_056134225.1	ASM5613422v1	Complete Genome	4071134	4071134	PRJNA1313454	Thailand: Chiang Mai	2022-06-14	Patient's specimen from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.51	89.57	False
+GCA_056134305.1	ASM5613430v1	Complete Genome	3957930	3957930	PRJNA1313454	Thailand: Chiang Mai	2022-06-28	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.0	91.13	False
+GCA_056134315.1	ASM5613431v1	Complete Genome	3885714	3885714	PRJNA1313454	Thailand: Chiang Mai	2022-05-19	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	98.71	93.15	False
+GCA_056134345.1	ASM5613434v1	Complete Genome	3990174	3990174	PRJNA1313454	Thailand: Chiang Mai	2022-12-03	Patient's specimen (Urine) from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	97.89	90.17	False
+GCA_056135265.1	ASM5613526v1	Complete Genome	3891825	3891825	PRJNA1313454	Thailand: Chiang Mai	2023-04-12	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.37	93.17	False
+GCA_056135355.1	ASM5613535v1	Complete Genome	4131414	4131414	PRJNA1313454	Thailand: Chiang Mai	2023-04-11	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.23	86.21	False
+GCA_056135385.1	ASM5613538v1	Complete Genome	3942165	3942165	PRJNA1313454	Thailand: Chiang Mai	2023-01-17	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.71	92.25	False
+GCA_056135405.1	ASM5613540v1	Complete Genome	3886589	3886589	PRJNA1313454	Thailand: Chiang Mai	2023-02-25	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.35	94.42	False
+GCA_056135415.1	ASM5613541v1	Complete Genome	3867462	3867462	PRJNA1313454	Thailand: Chiang Mai	2023-02-06	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.57	94.27	False
+GCA_056135445.1	ASM5613544v1	Complete Genome	3918609	3918609	PRJNA1313454	Thailand: Chiang Mai	2023-03-22	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.16	93.2	False
+GCA_056135465.1	ASM5613546v1	Complete Genome	3932400	3932400	PRJNA1313454	Thailand: Chiang Mai	2023-04-09	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.62	91.05	False
+GCA_056135485.1	ASM5613548v1	Complete Genome	3925645	3925645	PRJNA1313454	Thailand: Chiang Mai	2023-03-26	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	97.85	92.7	False
+GCA_056135505.1	ASM5613550v1	Complete Genome	4032291	4032291	PRJNA1313454	Thailand: Chiang Mai	2023-04-19	Patient's specimen (Bronchoalveolar lavag) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.39	90.59	False
+GCA_056135605.1	ASM5613560v1	Complete Genome	4260559	4260559	PRJNA1313454	Thailand: Chiang Mai	2023-05-23	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.25	86.54	False
+GCA_056135645.1	ASM5613564v1	Complete Genome	4006905	4006905	PRJNA1313454	Thailand: Chiang Mai	2023-05-27	Patient's specimen (Hemoculture) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.03	90.06	False
+GCA_056135705.1	ASM5613570v1	Complete Genome	3877674	3877674	PRJNA1313454	Thailand: Chiang Mai	2023-05-28	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	97.86	93.36	False
+GCA_056135725.1	ASM5613572v1	Complete Genome	4168172	4168172	PRJNA1313454	Thailand: Chiang Mai	2023-10-29	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.26	86.93	False
+GCA_056135745.1	ASM5613574v1	Complete Genome	4099546	4099546	PRJNA1313454	Thailand: Chiang Mai	2023-07-28	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.15	87.57	False
+GCA_056135765.1	ASM5613576v1	Complete Genome	4062610	4062610	PRJNA1313454	Thailand: Chiang Mai	2023-06-27	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.4	88.85	False
+GCA_056135785.1	ASM5613578v1	Complete Genome	4106675	4106675	PRJNA1313454	Thailand: Chiang Mai	2023-08-15	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.08	86.34	False
+GCA_056135805.1	ASM5613580v1	Complete Genome	4057128	4057128	PRJNA1313454	Thailand: Chiang Mai	2023-06-22	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.08	87.84	False
+GCA_056135825.1	ASM5613582v1	Complete Genome	3974199	3974199	PRJNA1313454	Thailand: Chiang Mai	2023-12-11	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.0	90.19	False
+GCA_056135845.1	ASM5613584v1	Complete Genome	3952886	3952886	PRJNA1313454	Thailand: Chiang Mai	2023-12-03	Patient's specimen (Urine) from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	97.78	91.68	False
+GCA_056135865.1	ASM5613586v1	Complete Genome	3923455	3923455	PRJNA1313454	Thailand: Chiang Mai	2023-08-23	Patient's specimen (Hemoculture) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	99.27	97.43	False
+GCA_056135965.1	ASM5613596v1	Complete Genome	4051791	4051791	PRJNA1313454	Thailand: Chiang Mai	2023-05-18	Patient's specimen (Bronchoalveolar lavag) from ward of Maharaj Nakorn Chiang Mai Hospital, Thailand	Homo sapiens	98.36	90.28	False
+GCA_056149385.1	ASM5614938v1	Complete Genome	3958021	3958021	PRJNA1313454	Thailand: Chiang Mai	2022-06-27	Patient's specimen (Sputum) from ward of Maharaj Nakorn Chiang Mai hospital, Thailand	Homo sapiens	97.96	90.69	False
+GCA_058449425.1	ASM5844942v1	Complete Genome	4004572	4004572	PRJNA1093407	China	2023-11-14	specimen		98.73	89.97	False
+GCA_059700865.1	ASM5970086v1	Scaffold	4097499	346343	PRJDB42112	Japan:Chiba	2021	missing	Homo sapiens	97.88	87.58	True
+GCA_059701555.1	ASM5970155v1	Scaffold	3935102	256663	PRJDB42112	Japan:Kyoto	2022	missing	Homo sapiens	98.5	93.07	True
+GCA_060301265.1	ASM6030126v1	Scaffold	4180310	529760	PRJNA1417590	India: Rishikesh	2024-06-18	blood from patient with leukemia	Homo sapiens	97.71	86.92	False
+GCA_060301285.1	ASM6030128v1	Scaffold	4121380	168207	PRJNA1417590	India: Rishikesh	2025-07-05	blood from patient with leukemia	Homo sapiens	98.11	86.62	False
+GCA_062057425.1	ASM62057425v1	Scaffold	3976654	486445	PRJNA1541370	Brazil: Sao Paulo, Sao Paulo	2023	blood	Homo sapiens	97.89	89.86	True
+GCA_062057462.1	ASM62057462v1	Scaffold	3802785	650167	PRJNA1541370	Brazil: Sao Paulo, Mogi das Cruzes	2023	cerebrospinal fluid	Homo sapiens	98.73	94.33	True
+GCA_062064830.1	ASM62064830v1	Complete Genome	4105420	4105420	PRJNA1526345	China: Chengdu, Sichuan	2025-09-05	BALF	Homo sapiens	98.25	87.9	False
+GCA_900156985.1	ASM90015698v1	Scaffold	3959008	395642	PRJEB14302					98.76	90.9	False
+GCA_900156995.1	ASM90015699v1	Scaffold	3847345	135602	PRJEB14302					98.79	93.44	False
+GCA_009697265.1	ASM969726v1	Complete Genome	4203861	4203861	PRJNA589371	Taiwan	2011	blood sample	Homo sapiens	98.49	88.13	True
+GCA_009810215.1	ASM981021v1	Complete Genome	4316163	4316163	PRJDB9120	Nepal:Kathmandu	2019		Homo sapiens	98.24	84.52	True
+GCA_965136785.1	CIP111203T	Scaffold	4030661	250273	PRJEB85433	not provided	not provided			99.99	99.29	True
+GCA_000689455.1	E18064v1_PRJEB5242	Scaffold	4036754	173573	PRJEB5242					98.29	90.01	True
+GCA_951394135.2	EAV_NNN508 complete genome sequence	Complete Genome	4139199	4139199	PRJEB49667	Viet Nam	2021-04-07	sputum	Homo sapiens	98.47	89.25	True
+GCA_927611585.2	EAV_NVB490 complete genome sequence	Complete Genome	4139197	4139197	PRJEB49667	Viet Nam	2021-04-02	bronchial fluid	Homo sapiens	98.47	89.25	True
+GCA_927611535.2	EAV_NVH72 complete genome sequence	Complete Genome	4167098	4167098	PRJEB49667	Viet Nam	2021-03-29	sputum	Homo sapiens	98.24	86.88	True
+GCA_927611525.2	EAV_VTKC53 complete genome sequence	Complete Genome	4120123	4120123	PRJEB49667	Viet Nam	2020-09-05	sputum	Homo sapiens	98.31	88.14	True
+GCA_900156945.1	Elizabethkingia_anophelis_CIP108654	Scaffold	3988933	92504	PRJEB14302	France	2004	internal organs	Cyprinus carpio	98.42	88.05	True
+GCA_000982575.1	PW2806	Scaffold	3912805	24007	PRJEB5024					98.77	90.52	True

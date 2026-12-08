@@ -1,0 +1,160 @@
+accession	assembly_name	assembly_level	total_length	contig_n50	bioproject	geo_loc_name	collection_date	isolation_source	host	in_matrix	qc_flag
+GCA_001299055.1	11861_6#1	Scaffold	7030916	105647	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	True	
+GCA_001299265.1	11861_6#10	Scaffold	6849573	69084	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299115.1	11861_6#12	Scaffold	6451873	114365	PRJEB4659	USA	2013	wound	Homo sapiens	False	
+GCA_001299175.1	11861_6#13	Scaffold	6626314	108735	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001298795.1	11861_6#14	Scaffold	6955034	75404	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299095.1	11861_6#16	Scaffold	6776972	85851	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299295.1	11861_6#17	Scaffold	6644111	91327	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299195.1	11861_6#18	Scaffold	6946755	78915	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299155.1	11861_6#22	Scaffold	6494608	109654	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001298935.1	11861_6#23	Scaffold	6453571	122119	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299015.1	11861_6#24	Scaffold	6373315	93215	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299235.1	11861_6#4	Scaffold	6790870	80637	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001298915.1	11861_6#5	Scaffold	6368196	123178	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299035.1	11861_6#6	Scaffold	6656240	90155	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001298895.1	11861_6#69	Scaffold	6529137	86242	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299415.1	11861_6#70	Scaffold	6425467	142304	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299335.1	11861_6#71	Scaffold	6865749	89963	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_001299215.1	11861_6#72	Scaffold	6372262	308415	PRJEB4659	USA	2013	cystic fibrosis sputum	Homo sapiens	False	
+GCA_900475575.1	44257_A01	Complete Genome	6735421	6735421	PRJEB6403			Pus	Homo sapiens	True	
+GCA_000967095.1	A.x.NH44784-1996	Chromosome	6916670	627136	PRJNA40627					False	
+GCA_001051055.1	ASM105105v1	Complete Genome	5876049	5876049	PRJNA288995	USA: Minneapolis	2014-03	cystic fibrosis lung	Homo sapiens	False	flagged
+GCA_001057595.1	ASM105759v1	Scaffold	6598650	16140	PRJNA267549	USA: WA	missing	missing	Homo sapiens	False	
+GCA_010815595.1	ASM1081559v1	Scaffold	6581701	27953	PRJNA591881	USA: Temple, Texas	2019-05-08	blood	Homo sapiens	False	
+GCA_013282235.1	ASM1328223v1	Complete Genome	6452474	6452474	PRJNA604252	USA: Wisconsin	2010-07-12	Ear effusion	Homo sapiens	False	
+GCA_013282255.1	ASM1328225v1	Complete Genome	6608203	6608203	PRJNA604252	USA: Wisconsin	2010-06-29	Cystic fibrosis lung sputum	Homo sapiens	False	
+GCA_013343135.1	ASM1334313v1	Complete Genome	6806438	6806438	PRJNA231221	Germany: Braunschweig	missing	missing	missing	True	
+GCA_014490035.1	ASM1449003v1	Complete Genome	6761376	6761376	PRJNA659873	China	2013-11-26	soil		False	flagged
+GCA_001558755.2	ASM155875v2	Complete Genome	6886958	6864988	PRJNA231221	USA:DC	2014-03-29	broviac blood	Homo sapiens	False	flagged
+GCA_001558915.2	ASM155891v2	Complete Genome	6565735	6547320	PRJNA231221	USA:DC	2014-05-20	sputum	Homo sapiens	False	flagged
+GCA_001559195.2	ASM155919v2	Complete Genome	6268754	6268754	PRJNA231221	USA:DC	2014-04-08	sputum	Homo sapiens	False	
+GCA_001566985.1	ASM156698v1	Scaffold	5837249	222214	PRJNA311337	USA: Farm from Cypress, Texas	2013-09-09	soil		False	flagged
+GCA_016027035.1	ASM1602703v1	Complete Genome	6812921	6812921	PRJNA231221	not applicable	missing	missing	missing	True	
+GCA_016403305.1	ASM1640330v1	Chromosome	6894935	6894835	PRJNA231221	Germany: Braunschweig	missing	missing	missing	False	
+GCA_000165835.1	ASM16583v1	Complete Genome	7359146	7013095	PRJNA48393					False	flagged
+GCA_016599195.1	ASM1659919v1	Scaffold	6534059	458598	PRJNA686214	India: Puttaparthi	2016-06-06	blood	Homo sapiens	True	
+GCA_016728825.1	ASM1672882v1	Complete Genome	6901970	6895608	PRJNA231221	Germany: Braunschweig	missing	missing	missing	False	
+GCA_017745625.1	ASM1774562v1	Scaffold	6098154	208222	PRJNA587043	Viet Nam: South region	2018-04-30	soil		False	flagged
+GCA_001807115.1	ASM180711v1	Scaffold	6633798	28205	PRJNA269874			blood	Homo sapiens	False	
+GCA_001810925.1	ASM181092v1	Scaffold	6741417	102338	PRJNA299926			wound mouth	Homo sapiens	False	
+GCA_001813885.1	ASM181388v1	Scaffold	6433428	54391	PRJNA300093			sputum	Homo sapiens	False	
+GCA_001815425.1	ASM181542v1	Scaffold	6481690	50694	PRJNA300177			sputum	Homo sapiens	False	
+GCA_001815885.1	ASM181588v1	Scaffold	6844028	10524	PRJNA269806			respiratory	Homo sapiens	False	
+GCA_001957065.1	ASM195706v1	Scaffold	7114995	209421	PRJNA343957	Australia: Brisbane	2005	sputum	Homo sapiens	True	
+GCA_022320945.1	ASM2232094v1	Scaffold	6615744	376713	PRJNA799738	Russia: Samara	2020-02		Homo sapiens	True	
+GCA_022320975.1	ASM2232097v1	Scaffold	6858954	1102588	PRJNA799738	Russia: Samara	2020-02		Homo sapiens	False	
+GCA_022321005.1	ASM2232100v1	Scaffold	6865894	381529	PRJNA799738	Russia: Moscow	2020-02		Homo sapiens	False	
+GCA_022321065.1	ASM2232106v1	Scaffold	6510324	561073	PRJNA799738	Russia: Moscow	2020-01		Homo sapiens	False	
+GCA_022321095.1	ASM2232109v1	Scaffold	6525893	253029	PRJNA799738	Russia: Moscow	2020-01		Homo sapiens	False	
+GCA_022321165.1	ASM2232116v1	Scaffold	6654928	468297	PRJNA799738	Russia: Samara	2020-01		Homo sapiens	False	
+GCA_022321185.1	ASM2232118v1	Scaffold	6454839	500665	PRJNA799738	Russia: Moscow	2020-01		Homo sapiens	False	
+GCA_022321275.1	ASM2232127v1	Scaffold	6446555	459588	PRJNA799738	Russia: Samara	2020-01		Homo sapiens	False	
+GCA_022321345.1	ASM2232134v1	Scaffold	6737610	406130	PRJNA799738	Russia: Samara	2020-01		Homo sapiens	False	
+GCA_022325135.1	ASM2232513v1	Scaffold	6223353	292225	PRJNA799738	Russia: Moscow	2020-02		Homo sapiens	False	
+GCA_022325165.1	ASM2232516v1	Scaffold	6347020	469773	PRJNA799738	Russia: Moscow	2020-01		Homo sapiens	False	
+GCA_022325205.1	ASM2232520v1	Scaffold	6576144	443674	PRJNA799738	Russia: Moscow	2020-01		Homo sapiens	False	
+GCA_022325265.1	ASM2232526v1	Scaffold	6511096	503962	PRJNA799738	Russia: Moscow	2020-01		Homo sapiens	False	
+GCA_022524565.1	ASM2252456v1	Scaffold	6229403	40597	PRJNA782431	Germany:Muenster	2017	sputum	Homo sapiens	False	
+GCA_022524575.1	ASM2252457v1	Scaffold	6817940	39569	PRJNA782431	Germany:Muenster	2017	sputum	Homo sapiens	False	
+GCA_022524625.1	ASM2252462v1	Scaffold	6391394	16478	PRJNA782431	Germany:Muenster	2017	sputum	Homo sapiens	False	
+GCA_022524705.1	ASM2252470v1	Scaffold	6649976	61124	PRJNA782431	Germany:Muenster	2017	sputum	Homo sapiens	False	
+GCA_022524775.1	ASM2252477v1	Scaffold	6819966	46107	PRJNA782431	Germany:Muenster	2016	sputum	Homo sapiens	False	
+GCA_022524795.1	ASM2252479v1	Scaffold	6510989	18688	PRJNA782431	Germany:Muenster	2016	sputum	Homo sapiens	False	
+GCA_022524805.1	ASM2252480v1	Scaffold	6844032	17688	PRJNA782431	Germany:Muenster	2017	sputum	Homo sapiens	False	
+GCA_022524845.1	ASM2252484v1	Scaffold	6355930	17007	PRJNA782431	Germany:Muenster	2016	sputum	Homo sapiens	False	
+GCA_022524865.1	ASM2252486v1	Scaffold	6561755	54133	PRJNA782431	Germany:Muenster	2015	sputum	Homo sapiens	False	
+GCA_022524875.1	ASM2252487v1	Scaffold	6513274	27593	PRJNA782431	Germany:Muenster	2015	sputum	Homo sapiens	False	
+GCA_022524925.1	ASM2252492v1	Scaffold	6617313	11735	PRJNA782431	Germany:Muenster	2015	sputum	Homo sapiens	False	
+GCA_022524945.1	ASM2252494v1	Scaffold	6600402	16936	PRJNA782431	Germany:Muenster	2015	sputum	Homo sapiens	False	
+GCA_022524965.1	ASM2252496v1	Scaffold	6522687	23877	PRJNA782431	Germany:Muenster	2014	sputum	Homo sapiens	False	
+GCA_022524985.1	ASM2252498v1	Scaffold	6557350	20012	PRJNA782431	Germany:Muenster	2014	sputum	Homo sapiens	False	
+GCA_022525005.1	ASM2252500v1	Scaffold	6793680	37212	PRJNA782431	Germany:Muenster	2014	sputum	Homo sapiens	False	
+GCA_022525015.1	ASM2252501v1	Scaffold	6601448	16842	PRJNA782431	Germany:Muenster	2014	sputum	Homo sapiens	False	
+GCA_022525045.1	ASM2252504v1	Scaffold	6719836	9211	PRJNA782431	Germany:Muenster	2013	sputum	Homo sapiens	False	
+GCA_022525125.1	ASM2252512v1	Scaffold	6749665	21861	PRJNA782431	Germany:Muenster	2012	sputum	Homo sapiens	False	
+GCA_022525145.1	ASM2252514v1	Scaffold	6573071	60994	PRJNA782431	Germany:Muenster	2011	sputum	Homo sapiens	False	
+GCA_022525195.1	ASM2252519v1	Scaffold	6576815	20863	PRJNA782431	Germany:Muenster	2011	sputum	Homo sapiens	False	flagged
+GCA_022525245.1	ASM2252524v1	Scaffold	6617313	11735	PRJNA782431	Germany:Muenster	2010	sputum	Homo sapiens	False	
+GCA_022525285.1	ASM2252528v1	Scaffold	6748671	16099	PRJNA782431	Germany:Muenster	2010	sputum	Homo sapiens	False	
+GCA_022525305.1	ASM2252530v1	Scaffold	6763797	20026	PRJNA782431	Germany:Muenster	2010	sputum	Homo sapiens	False	
+GCA_022525315.1	ASM2252531v1	Scaffold	6611906	20765	PRJNA782431	Germany:Muenster	2010	sputum	Homo sapiens	False	
+GCA_022525345.1	ASM2252534v1	Scaffold	6764305	19510	PRJNA782431	Germany:Muenster	2009	sputum	Homo sapiens	False	
+GCA_022525445.1	ASM2252544v1	Scaffold	6203379	39106	PRJNA782431	Germany:Muenster	2006	sputum	Homo sapiens	False	
+GCA_022525465.1	ASM2252546v1	Scaffold	6502761	15197	PRJNA782431	Germany:Muenster	2009	sputum	Homo sapiens	False	
+GCA_022870085.1	ASM2287008v1	Complete Genome	6813185	6813185	PRJNA605254	missing	missing	missing	missing	True	
+GCA_002294075.1	ASM229407v1	Scaffold	6666169	333788	PRJNA348753	USA:New York City	not applicable	metal		False	
+GCA_002453655.1	ASM245365v1	Scaffold	5593947	30350	PRJNA348753	USA:New York City	not applicable	metal/plastic		False	flagged
+GCA_002479575.1	ASM247957v1	Scaffold	5504714	23896	PRJNA348753	USA:New York City	not applicable	wood		False	
+GCA_025426095.1	ASM2542609v1	Complete Genome	6611782	6611782	PRJNA812595	USA	2021-06-29	urine	Homo sapiens	False	
+GCA_003046685.1	ASM304668v1	Scaffold	6301297	5102	PRJNA448204	Bangladesh:Bogra	2015-08-19	environmental		True	
+GCA_031977415.1	ASM3197741v1	Scaffold	4072746	2921	PRJNA850115	USA	2013-07-11	urban		False	
+GCA_031991975.1	ASM3199197v1	Scaffold	4475890	4582	PRJNA850115	USA	2013-07-17	urban		False	
+GCA_031994865.1	ASM3199486v1	Scaffold	6681830	427985	PRJNA850115	USA	2013-07-30	urban		False	
+GCA_032059525.1	ASM3205952v1	Scaffold	4041285	4235	PRJNA850115	USA	2013-08-02	urban		False	
+GCA_032112585.1	ASM3211258v1	Scaffold	6400827	35401	PRJNA850115	USA	2013-08-07	urban		False	
+GCA_032112745.1	ASM3211274v1	Scaffold	4126254	7474	PRJNA850115	USA	2013-08-07	urban		False	
+GCA_032703345.1	ASM3270334v1	Complete Genome	6939500	6939500	PRJNA940286	China:Shanghai	2020-09-01	oil field		False	
+GCA_003293615.1	ASM329361v1	Chromosome	6520871	867089	PRJNA391768	Brazil: Florianopolis, UFSC	2016	Solanacea rhizosphere		True	
+GCA_033096405.1	ASM3309640v1	Complete Genome	7071873	7071873	PRJDB15726	Japan:Tokyo, Bunkyo, the University of Tokyo	2022-09-06	The liquid medium of a hybrid biological-inorganic system reactor		True	
+GCA_034078005.1	ASM3407800v1	Complete Genome	6930067	6930067	PRJNA1043399	Nigeria: Ibadan, Oyo State	2022-12-20			True	
+GCA_034424885.1	ASM3442488v1	Scaffold	6790880	62655	PRJNA1051020	Argentina: Buenos Aires	2023	sputum	Homo sapiens	True	
+GCA_034424905.1	ASM3442490v1	Scaffold	6792453	59844	PRJNA1051020	Argentina: Buenos Aires	2023	sputum	Homo sapiens	False	
+GCA_034424925.1	ASM3442492v1	Scaffold	6801484	387021	PRJNA1051020	Argentina: Buenos Aires	2023	sputum	Homo sapiens	False	
+GCA_036527295.1	ASM3652729v1	Scaffold	6463344	935938	PRJNA904512	India:New Delhi,Hauz Khas	2021-02-15	domestic wastewater enriched in microbial fuel cell without fumarate (NF1)		False	
+GCA_038024235.1	ASM3802423v1	Complete Genome	6328122	6328122	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	True	
+GCA_038024245.1	ASM3802424v1	Complete Genome	6466641	6466641	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	
+GCA_038024645.1	ASM3802464v1	Complete Genome	6466637	6466637	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	
+GCA_038024655.1	ASM3802465v1	Complete Genome	6433166	6433166	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	
+GCA_038024665.1	ASM3802466v1	Complete Genome	6435971	6435971	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	
+GCA_038024675.1	ASM3802467v1	Complete Genome	6350255	6350255	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	
+GCA_038024685.1	ASM3802468v1	Complete Genome	6350934	6350934	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	
+GCA_038049885.1	ASM3804988v1	Complete Genome	6701428	6701428	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	flagged
+GCA_038049895.1	ASM3804989v1	Complete Genome	6348695	6348695	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	
+GCA_038049905.1	ASM3804990v1	Complete Genome	6699270	6699270	PRJNA1090678	Taiwan	1990-10-30		Homo sapiens	False	flagged
+GCA_040438975.1	ASM4043897v1	Complete Genome	6650369	6650369	PRJNA1097799	China	2022-10	rhizosphere soil of Moso		False	
+GCA_042235685.1	ASM4223568v1	Chromosome	6418055	2334718	PRJNA904512	India:New Delhi,Hauz Khas	2021-02-15	domestic wastewater enriched in microbial fuel cell with added fumarate (F1)		False	
+GCA_050092775.1	ASM5009277v1	Complete Genome	6590320	6590320	PRJNA1148967	USA: Maryland, Bethesda	2014-07-15		Homo sapiens	False	
+GCA_050092785.1	ASM5009278v1	Complete Genome	6590408	6590408	PRJNA1148967	USA: Maryland, Bethesda	2015-02-11		Homo sapiens	False	
+GCA_050093275.1	ASM5009327v1	Complete Genome	6581312	6581312	PRJNA1148967	USA: Maryland, Bethesda	2016-02-24		Homo sapiens	False	
+GCA_050272315.1	ASM5027231v1	Scaffold	6694380	56442	PRJNA1106891	USA	not applicable			False	
+GCA_000508285.1	ASM50828v1	Complete Genome	6683584	6683584	PRJNA209573	missing	missing	missing	missing	True	
+GCA_051295355.1	ASM5129535v1	Chromosome	6369392	58451	PRJNA944681	USA: California	2017	CF patient lungs	Homo sapiens	False	
+GCA_051518195.1	ASM5151819v1	Chromosome	6463886	96434	PRJNA944681	USA: California	2017	CF patient lungs	Homo sapiens	False	
+GCA_051518205.1	ASM5151820v1	Chromosome	6482880	73488	PRJNA944681	USA: California	2016	CF patient lungs	Homo sapiens	False	
+GCA_051519085.1	ASM5151908v1	Chromosome	6491541	44549	PRJNA944681	USA: California	2016	CF patient lungs	Homo sapiens	False	
+GCA_053470265.2	ASM5347026v2	Complete Genome	6757409	6757409	PRJNA1336156	Austria	2025-03-03		Homo sapiens	True	
+GCA_054132505.1	ASM5413250v1	Complete Genome	6421697	6421697	PRJNA778939	China:Beijing	2017-07-01	soil	peanut	False	
+GCA_054658775.1	ASM5465877v1	Scaffold	7219506	17024	PRJDB19849	Myanmar:Mandalay	2017		Homo sapiens	True	
+GCA_054658795.1	ASM5465879v1	Scaffold	6784348	84617	PRJDB19849	Myanmar:Yangon	2016		Homo sapiens	False	
+GCA_054658815.1	ASM5465881v1	Scaffold	6760718	89963	PRJDB19849	Myanmar:Yangon	2016		Homo sapiens	False	
+GCA_054658835.1	ASM5465883v1	Scaffold	6792982	68490	PRJDB19849	Myanmar:Yangon	2016		Homo sapiens	False	
+GCA_054962175.1	ASM5496217v1	Complete Genome	6395286	6395286	PRJNA1392319	Thailand: Bangkok	2022-10-12	PHBV soil	not provided	True	
+GCA_055381225.1	ASM5538122v1	Complete Genome	6775260	6775260	PRJDB20694	Japan:Saitama, Arakawa River	1996	soil by enrichment with biphenyl as the sole source of carbon and energy		False	flagged
+GCA_055387535.1	ASM5538753v1	Complete Genome	6652480	6652480	PRJDB19849	Myanmar:Mandalay	2016		Homo sapiens	False	
+GCA_059579495.1	ASM5957949v1	Complete Genome	6356108	6356108	PRJNA1492331	China:Anhui	2024-11-20	aquaculture water		False	
+GCA_060217165.1	ASM6021716v1	Complete Genome	6471413	6471413	PRJNA1455263	United Kingdom	2013-10-30	sputum	Homo sapiens	True	
+GCA_061568515.1	ASM61568515v1	Complete Genome	6263437	6263437	PRJNA1357862	China	2023-11	soil		False	flagged
+GCA_062039155.1	ASM62039155v1	Complete Genome	6814501	6714729	PRJNA1473090	Spain: Barcelona	2022-12-09		Homo sapiens	True	
+GCA_062039156.1	ASM62039156v1	Complete Genome	6814500	6714728	PRJNA1473090	Spain: Barcelona	2022-11-15		Homo sapiens	False	
+GCA_062039157.1	ASM62039157v1	Complete Genome	6863896	6754868	PRJNA1473090	Spain: Barcelona	2022-06-01		Homo sapiens	False	
+GCA_062039158.1	ASM62039158v1	Complete Genome	6919582	6806901	PRJNA1473090	Spain: Barcelona	2022-11-15		Homo sapiens	False	
+GCA_008432465.1	ASM843246v1	Complete Genome	6402982	6402982	PRJNA563576	China	2018-12	alveolar lavage fluid	Homo sapiens	False	
+GCA_008631215.1	ASM863121v1	Scaffold	6441875	1032880	PRJNA564585	Oman:Muscat	2015-05	date palm rhizosphere		True	
+GCA_009363015.1	ASM936301v1	Complete Genome	6222121	5943204	PRJNA577771	China	2013	soil		False	flagged
+GCA_977010995.1	ASM97701099v1	Complete Genome	6428212	6428212	PRJEB88388	Italy	2024	HCH-degrading enrichment culture obtained through enrichment of a HCH-polluted soil sample: IT_COL_03_C_S_EC002_T02		False	
+GCA_000186185.1	Achr_xylo_C54_V2	Scaffold	6514720	17332	PRJNA38739	not provided	not provided	missing	Homo sapiens	True	
+GCA_900009115.1	BN2877	Complete Genome	6501194	6501194	PRJEB11308					False	
+GCA_900009125.1	BN2905	Complete Genome	6626924	6626924	PRJEB11387	Thailand	2012-04-02	urine	Homo sapiens	False	
+GCA_001457475.1	NCTC10807	Complete Genome	6813182	6813182	PRJEB6403	Japan	1971	pus	Homo sapiens	True	
+GCA_900010105.1	R8	Complete Genome	6690584	6690584	PRJEB11392	Thailand	2010-12-21	Peripheral blood	Homo sapiens	False	
+GCA_904067205.1	UGAX1	Scaffold	6449056	392471	PRJEB39103	France	2017-07-25	BAL	Homo sapiens	True	
+GCA_904067375.1	UGAX2	Scaffold	6448480	275636	PRJEB39103	France	2017-09-15	BAL	Homo sapiens	False	
+GCA_904067195.1	UGAX3	Scaffold	6497721	392476	PRJEB39103	France	2017-09-15	BAL	Homo sapiens	True	
+GCA_904067315.1	UGAX5	Scaffold	6447240	392455	PRJEB39103	France	2017-10-12	BAL	Homo sapiens	False	
+GCA_904067255.1	UGAX6	Scaffold	6443446	392595	PRJEB39103	France	2017-10-12	BAL	Homo sapiens	False	
+GCA_904067355.1	UGAX7	Scaffold	6446858	272428	PRJEB39103	France	2018-02-08	BAL	Homo sapiens	False	
+GCA_904067265.1	UGAX8	Scaffold	6446872	237224	PRJEB39103	France	2018-02-08	BAL	Homo sapiens	False	
+GCA_904067385.1	UGAX9	Scaffold	6447819	321123	PRJEB39103	France	2018-02-08	BAL	Homo sapiens	False	
+GCA_902363095.2	UHGG_MGYG-HGUT-00091	Scaffold	6684403	710199	PRJEB33885	United Kingdom		human gut		False	
+GCA_000517225.1	X02736v1	Scaffold	7048698	58195	PRJNA209574	China	2010-08	sputum	Homo sapiens	True	
